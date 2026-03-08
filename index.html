@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Liquid Brand Kit</title>
+  <meta name="description"
+    content="Official Liquid Brand Kit - Logos, Colors, Emoji, Stickers & Spotlight assets by Kersa">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="official-brandkit/SVG/Favicon1.svg">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container">
+      <nav class="nav-inner">
+        <a href="#" class="nav-brand">Liquid Brand Kit</a>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#logos">Logos</a></li>
+          <li><a href="#colors">Colors</a></li>
+          <li><a href="#emoji">Emoji</a></li>
+          <li><a href="#stickers">Stickers</a></li>
+          <li><a href="#spotlight">Spotlight</a></li>
+        </ul>
+        <button class="burger" id="burger" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#logos" onclick="closeMenu()">Logos</a>
+    <a href="#colors" onclick="closeMenu()">Colors</a>
+    <a href="#emoji" onclick="closeMenu()">Emoji</a>
+    <a href="#stickers" onclick="closeMenu()">Stickers</a>
+    <a href="#spotlight" onclick="closeMenu()">Spotlight</a>
+  </div>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Liquid - Brand Kit by Kersa</h2>
+      <p>Download official brand assets, color palettes, emoji, stickers & spotlight</p>
+      <a href="zip/mOWxjAWALEatcx5u33zlVC0zzfQ.zip" download class="btn-download-kit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+        Download Official Brand Kit
+      </a>
+    </div>
+  </section>
+
+  <div id="app-sections" class="container"></div>
+
+  <div class="lightbox" id="lightbox">
+    <button class="close-btn" id="lightbox-close">&times;</button>
+    <img id="lightbox-img" alt="Full view">
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <footer class="footer">
+    <p>Made by <a href="https://x.com/kersa1n" target="_blank" rel="noopener">Kersa1n</a></p>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('burger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    let menuOpen = false;
+    burger.addEventListener('click', () => {
+      menuOpen = !menuOpen;
+      mobileMenu.classList.toggle('open', menuOpen);
+      document.body.style.overflow = menuOpen ? 'hidden' : '';
+    });
+    function closeMenu() {
+      menuOpen = false;
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  </script>
+  <script src="builder.js"></script>
+</body>
+
+</html>
